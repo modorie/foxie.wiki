@@ -120,10 +120,4 @@ closed #[issue number]   (ex: closed #1)
 
 - Protected Branch로 master branch를 보호
 - 최소 리뷰어를 통해 웬만해서는 Approve 받고 Merge 하기
-
-![https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bcb5d436-3ef3-4f29-977e-9185a97f85cf/Untitled.png](https://s3-us-west-2.amazonaws.com/secure.notion-static.com/bcb5d436-3ef3-4f29-977e-9185a97f85cf/Untitled.png)
-
-## Ref
-
-- [https://github.com/aaronLab](https://github.com/aaronLab)
-- [https://techblog.woowahan.com/2553/](https://techblog.woowahan.com/2553/)
+- 최소 인원 1명
